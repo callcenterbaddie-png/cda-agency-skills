@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cda-agency-skills",
+  "description": "Design skills for the CDA Agency App: Taste (anti-slop frontend) and PPT Master (editable PPTX generation). Repackaged with standard plugin manifests so they load in Claude Cowork.",
+  "owner": {
+    "name": "callcenterbaddie-png",
+    "url": "https://github.com/callcenterbaddie-png"
+  },
+  "plugins": [
+    {
+      "name": "taste-skill",
+      "source": "./plugins/taste-skill",
+      "description": "tasteskill: professional company websites at the figma.com and x.ai level, with one section per screen, real photographs, real product UI, and a real-browser checker and finish gate.",
+      "category": "design"
+    },
+    {
+      "name": "ppt-master",
+      "source": "./plugins/ppt-master",
+      "description": "Generate natively editable PPTX from PDF / DOCX / URL / Markdown with real DrawingML shapes, text boxes, charts and animations. Run `pip install -r requirements.txt` inside the skill for the Python post-processing scripts.",
+      "category": "productivity"
+    }
+  ]
+}
